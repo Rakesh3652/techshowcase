@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utility classes */
+.btn-primary {
+  @apply bg-gradient-to-r from-primaryStart to-primaryEnd text-white font-semibold py-2 px-4 rounded-lg shadow-sm hover:brightness-95 transition;
+}
+.btn-secondary {
+  @apply bg-gray-100 text-gray-800 py-2 px-4 rounded-lg hover:bg-gray-200 transition;
+}
+.input-field {
+  @apply border border-gray-200 rounded-md p-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-300;
+}
+.card {
+  @apply bg-white rounded-xl2 shadow-card p-4 transition hover:shadow-lg;
+}
